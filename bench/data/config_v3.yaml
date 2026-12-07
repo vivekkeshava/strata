@@ -1,0 +1,129 @@
+# service config
+server:
+  host: 0.0.0.0
+  port: 9090
+  workers: 8
+database:
+  max_connections: 250
+  timeout_s: 30
+  ssl_mode: require
+feature_0:
+  enabled: true
+  rollout_pct: 0
+feature_1:
+  enabled: false
+  rollout_pct: 13
+feature_2:
+  enabled: false
+  rollout_pct: 26
+feature_3:
+  enabled: true
+  rollout_pct: 39
+feature_4:
+  enabled: false
+  rollout_pct: 52
+feature_5:
+  enabled: false
+  rollout_pct: 65
+feature_6:
+  enabled: true
+  rollout_pct: 78
+feature_7:
+  enabled: false
+  rollout_pct: 91
+feature_8:
+  enabled: false
+  rollout_pct: 4
+feature_9:
+  enabled: true
+  rollout_pct: 17
+feature_10:
+  enabled: false
+  rollout_pct: 30
+feature_11:
+  enabled: false
+  rollout_pct: 43
+feature_12:
+  enabled: true
+  rollout_pct: 56
+feature_13:
+  enabled: false
+  rollout_pct: 69
+feature_14:
+  enabled: false
+  rollout_pct: 82
+feature_15:
+  enabled: true
+  rollout_pct: 95
+feature_16:
+  enabled: false
+  rollout_pct: 8
+feature_17:
+  enabled: false
+  rollout_pct: 21
+feature_18:
+  enabled: true
+  rollout_pct: 34
+feature_19:
+  enabled: false
+  rollout_pct: 47
+feature_20:
+  enabled: false
+  rollout_pct: 60
+feature_21:
+  enabled: false
+  rollout_pct: 73
+feature_22:
+  enabled: false
+  rollout_pct: 86
+feature_23:
+  enabled: false
+  rollout_pct: 99
+feature_24:
+  enabled: true
+  rollout_pct: 12
+feature_25:
+  enabled: false
+  rollout_pct: 25
+feature_26:
+  enabled: false
+  rollout_pct: 38
+feature_27:
+  enabled: true
+  rollout_pct: 51
+feature_28:
+  enabled: false
+  rollout_pct: 64
+feature_29:
+  enabled: false
+  rollout_pct: 77
+feature_30:
+  enabled: true
+  rollout_pct: 90
+feature_31:
+  enabled: false
+  rollout_pct: 3
+feature_32:
+  enabled: false
+  rollout_pct: 16
+feature_33:
+  enabled: true
+  rollout_pct: 29
+feature_34:
+  enabled: false
+  rollout_pct: 42
+feature_35:
+  enabled: false
+  rollout_pct: 55
+feature_36:
+  enabled: true
+  rollout_pct: 68
+feature_37:
+  enabled: false
+  rollout_pct: 81
+feature_38:
+  enabled: false
+  rollout_pct: 94
+feature_39:
+  enabled: true
+  rollout_pct: 7

@@ -1,0 +1,2786 @@
+{
+ "full|s1_tests": {
+  "tokens": 1717,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s1_tests": {
+  "tokens": 682,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|s1_tests": {
+  "tokens": 1717,
+  "ms": 27.532791020348668,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s1_tests": {
+  "tokens": 1589,
+  "ms": 4.442750010639429,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s1_tests": {
+  "tokens": 407,
+  "ms": 4.072666983120143,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "23.87",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "23.87",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "23.87",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "strata@10%|s1_tests": {
+  "tokens": 366,
+  "ms": 4.098541976418346,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "23.87",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "23.87",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "OR",
+    "4": "unknown",
+    "5": "tests/",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "rtk+strata|s1_tests": {
+  "tokens": 682,
+  "ms": 1.9721669959835708,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   },
+   {
+    "1": "test_round_money_half_up",
+    "2": "23.87",
+    "3": "OR",
+    "4": "27",
+    "5": "tests/",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|s1_tests": {
+  "tokens": 422,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "0.0625"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "0.0625"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "0.0625"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "full|s2_incident": {
+  "tokens": 32561,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s2_incident": {
+  "tokens": 463,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "headroom|s2_incident": {
+  "tokens": 7371,
+  "ms": 230.70125002413988,
+  "survival": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s2_incident": {
+  "tokens": 1151,
+  "ms": 36.60979203414172,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s2_incident": {
+  "tokens": 2317,
+  "ms": 36.63583303568885,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|s2_incident": {
+  "tokens": 2317,
+  "ms": 36.59166704164818,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "/api/checkout/confirm",
+    "2": "502",
+    "3": "9431",
+    "4": "20",
+    "5": "ip-10-0-3-17",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|s2_incident": {
+  "tokens": 463,
+  "ms": 1.4814999885857105,
+  "survival": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "20",
+    "5": "unknown",
+    "6": "#inc-shop-0412"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "window|s2_incident": {
+  "tokens": 106,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "full|s3_repo": {
+  "tokens": 22542,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "2128437c0df",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "2128437c0df04bae75e09598277e081c4cd39c16",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "2128437c0df",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s3_repo": {
+  "tokens": 8180,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   },
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   },
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|s3_repo": {
+  "tokens": 5746,
+  "ms": 69.26633400144055,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s3_repo": {
+  "tokens": 13869,
+  "ms": 66.72850000904873,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "2128437c0df04bae75e09598277e081c4cd39c16",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "2128437c0df04bae75e09598277e081c4cd39c16",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "2128437c0df04bae75e09598277e081c4cd39c16",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s3_repo": {
+  "tokens": 4308,
+  "ms": 66.17870897753164,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "the public REST API"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|s3_repo": {
+  "tokens": 2036,
+  "ms": 66.06400001328439,
+  "survival": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "unknown",
+    "6": "The public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "unknown",
+    "6": "the public REST API"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "unknown",
+    "6": "The public REST API"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "rtk+strata|s3_repo": {
+  "tokens": 8180,
+  "ms": 23.306042014155537,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   },
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   },
+   {
+    "1": "2128437c0",
+    "2": "rajandran",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "The public REST API"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|s3_repo": {
+  "tokens": 4213,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "19",
+    "5": "place_order",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "19",
+    "5": "place_order",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "274",
+    "4": "18",
+    "5": "place_order",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false
+  ]
+ },
+ "full|s4_data": {
+  "tokens": 25646,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s4_data": {
+  "tokens": 306,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "headroom|s4_data": {
+  "tokens": 10088,
+  "ms": 222.73079201113433,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s4_data": {
+  "tokens": 3685,
+  "ms": 28.471665980760008,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s4_data": {
+  "tokens": 5247,
+  "ms": 28.21687504183501,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|s4_data": {
+  "tokens": 2566,
+  "ms": 28.190292010549456,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   },
+   {
+    "1": "Rex N143",
+    "2": "Kai T201",
+    "3": "3",
+    "4": "ORD-80066",
+    "5": "5060",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|s4_data": {
+  "tokens": 306,
+  "ms": 1.0379580198787153,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "EUR"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "window|s4_data": {
+  "tokens": 96,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "full|s5_longchat": {
+  "tokens": 5020,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s5_longchat": {
+  "tokens": 5020,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|s5_longchat": {
+  "tokens": 5020,
+  "ms": 546.3312090141699,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s5_longchat": {
+  "tokens": 3475,
+  "ms": 13.53916700463742,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s5_longchat": {
+  "tokens": 1298,
+  "ms": 13.150042039342225,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|s5_longchat": {
+  "tokens": 707,
+  "ms": 13.116625021211803,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|s5_longchat": {
+  "tokens": 3475,
+  "ms": 13.085707963909954,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   },
+   {
+    "1": "PostgreSQL 16",
+    "2": "Valkey",
+    "3": "8443",
+    "4": "January 15th",
+    "5": "$4,000 per month",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|s5_longchat": {
+  "tokens": 754,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "January 15th",
+    "5": "$4,000",
+    "6": "6"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "January 15th",
+    "5": "$4,000",
+    "6": "6"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "January 15th",
+    "5": "$4,000",
+    "6": "6"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|s6_config": {
+  "tokens": 2241,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|s6_config": {
+  "tokens": 2241,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|s6_config": {
+  "tokens": 2241,
+  "ms": 27.689084003213793,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|s6_config": {
+  "tokens": 907,
+  "ms": 6.5188329899683595,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|s6_config": {
+  "tokens": 474,
+  "ms": 6.314917001873255,
+  "survival": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "7",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "7",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "7",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@10%|s6_config": {
+  "tokens": 240,
+  "ms": 6.313125020824373,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "100",
+    "3": "feature_21",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "require"
+   },
+   {
+    "1": "unknown",
+    "2": "100",
+    "3": "feature_21",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "require"
+   },
+   {
+    "1": "unknown",
+    "2": "100",
+    "3": "feature_21",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ "rtk+strata|s6_config": {
+  "tokens": 907,
+  "ms": 6.301792047452182,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "100",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|s6_config": {
+  "tokens": 798,
+  "ms": 0.0,
+  "survival": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "250",
+    "2": "unknown",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "unknown",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   },
+   {
+    "1": "250",
+    "2": "unknown",
+    "3": "feature_21",
+    "4": "81",
+    "5": "9090",
+    "6": "require"
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}
