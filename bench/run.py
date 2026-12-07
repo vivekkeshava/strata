@@ -26,7 +26,12 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
 from strata import compact  # noqa: E402
 
-HEADROOM_PY = os.path.expanduser("~/.local/pipx/venvs/headroom-ai/bin/python")
+HEADROOM_PY = os.environ.get("HEADROOM_PY",
+                             os.path.expanduser("~/.local/pipx/venvs/headroom-ai/bin/python"))
+# Any command that reads a prompt on stdin and prints the answer works as the reader.
+DEFAULT_READER = ("claude -p --model {model} --tools '' --setting-sources '' "
+                  "--system-prompt 'You are a precise reading-comprehension assistant.'")
+READER = DEFAULT_READER
 CACHE = HERE / ".llm_cache.json"
 _LOCK = threading.Lock()
 enc = tiktoken.get_encoding("o200k_base")
@@ -164,8 +169,7 @@ def ask(prompt, model, trial=0):
     if key in cache:
         return cache[key]
     for attempt in range(3):
-        r = subprocess.run(["claude", "-p", "--model", model, "--tools", "", "--setting-sources", "",
-                            "--system-prompt", "You are a precise reading-comprehension assistant."],
+        r = subprocess.run(READER.format(model=model), shell=True,
                            input=prompt, capture_output=True, text=True, timeout=300,
                            cwd=str(HERE))
         out = r.stdout.strip()
@@ -198,18 +202,26 @@ def main():
     ap.add_argument("--model", default="haiku")
     ap.add_argument("--methods", default=",".join(list(METHODS) + ["window"]))
     ap.add_argument("--trials", type=int, default=1)
+    ap.add_argument("--corpus", default="corpus", help="corpus (dev) or heldout")
+    ap.add_argument("--reader-cmd", default=DEFAULT_READER,
+                    help="shell command: prompt on stdin -> answer on stdout; {model} is substituted")
     ap.add_argument("--query-aware", action="store_true",
                     help="put the questions in the final user turn BEFORE compaction")
     ap.add_argument("--recall", action="store_true", help="let the reader RECALL refs (strata store)")
     a = ap.parse_args()
+    global READER
+    READER = a.reader_cmd
     methods = a.methods.split(",")
-    corpus = json.loads((HERE / "corpus.json").read_text())
+    if not os.path.exists(HEADROOM_PY):
+        methods = [m for m in methods if not m.startswith("headroom")]
+        print("headroom not found (set HEADROOM_PY) - skipping", file=sys.stderr)
+    corpus = json.loads((HERE / f"{a.corpus}.json").read_text())
 
     if a.query_aware:
         for sc in corpus.values():
             qs = "\n".join(f"{i + 1}. {qa['q']}" for i, qa in enumerate(sc["qa"]))
             sc["messages"] = sc["messages"][:-1] + [{"role": "user", "content": "Answer these:\n" + qs}]
-    tag = a.model + ("_qaware" if a.query_aware else "") + ("_recall" if a.recall else "")
+    tag = a.corpus + "_" + a.model + ("_qaware" if a.query_aware else "") + ("_recall" if a.recall else "")
     from strata.core import _ref
     stores = {}
     for sname, sc in corpus.items():
@@ -273,7 +285,7 @@ def main():
     # ---------------- report
     scen = list(corpus)
     full_tok = sum(rows[("full", s)]["tokens"] for s in scen) if "full" in methods else None
-    lines = [f"Reader: {a.model} · trials: {a.trials} · query-aware: {a.query_aware} · recall: {a.recall}", "",
+    lines = [f"Corpus: {a.corpus} · Reader: {a.model} · trials: {a.trials} · query-aware: {a.query_aware} · recall: {a.recall}", "",
              f"| method | tokens | saved vs full | fact survival | QA accuracy | compress ms |",
              "|---|---:|---:|---:|---:|---:|"]
     summary = {}
@@ -305,7 +317,7 @@ def main():
         {f"{m}|{s}": {k: v for k, v in r.items() if k != "text"} for (m, s), r in rows.items()}, indent=1))
     for (m, s), r in rows.items():
         (out / "contexts").mkdir(exist_ok=True)
-        (out / "contexts" / f"{s}__{m.replace('%', 'pct').replace('+', '_')}.txt").write_text(r["text"])
+        (out / "contexts" / f"{a.corpus}__{s}__{m.replace('%', 'pct').replace('+', '_')}.txt").write_text(r["text"])
 
 
 if __name__ == "__main__":

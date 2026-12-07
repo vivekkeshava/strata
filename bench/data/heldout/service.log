@@ -1,0 +1,442 @@
+2027-03-02 09:00:01.013 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 775ms table=orders
+2027-03-02 09:00:03.408 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:00:06.703 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:00:10.518 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 561ms table=orders
+2027-03-02 09:00:13.862 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:00:15.887 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:00:16.788 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:00:17.280 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:00:20.602 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 481ms table=orders
+2027-03-02 09:00:24.069 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 874ms table=orders
+2027-03-02 09:00:25.118 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:00:27.345 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 423ms table=orders
+2027-03-02 09:00:28.643 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 329ms table=orders
+2027-03-02 09:00:31.513 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:00:35.472 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:00:36.492 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:00:38.098 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:00:41.454 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:00:44.970 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:00:45.760 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:00:48.880 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:00:50.263 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:00:53.841 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:00:57.088 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 558ms table=orders
+2027-03-02 09:00:59.012 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:02.544 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:01:05.899 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 727ms table=orders
+2027-03-02 09:01:09.543 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:01:12.877 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 474ms table=orders
+2027-03-02 09:01:14.716 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:01:17.204 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:01:19.721 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:21.485 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:22.882 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 549ms table=orders
+2027-03-02 09:01:24.468 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:01:26.724 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:01:30.823 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:33.458 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:35.270 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:01:38.273 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:01:39.059 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 451ms table=orders
+2027-03-02 09:01:41.717 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:01:43.259 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:01:45.328 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:01:48.056 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:01:52.033 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:01:54.974 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:01:57.683 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:01:58.086 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 389ms table=orders
+2027-03-02 09:02:02.086 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:02:03.897 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:02:06.412 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:02:10.353 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 851ms table=orders
+2027-03-02 09:02:14.726 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:02:17.675 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:18.823 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:02:19.682 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:02:23.695 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:26.610 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:27.757 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:02:31.372 ERROR [http-nio-8080-exec-3] c.a.c.CartController - request failed
+java.lang.NullPointerException: Cannot invoke "com.acme.cart.Item.getSku()" because "item" is null
+	at com.acme.cart.CartService.total(CartService.java:88)
+	at com.acme.cart.CartController.checkout(CartController.java:41)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:897)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2027-03-02 09:02:33.499 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:34.474 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:36.586 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:02:40.322 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:02:44.856 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 465ms table=orders
+2027-03-02 09:02:45.410 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:46.523 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:47.528 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:02:50.523 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 410ms table=orders
+2027-03-02 09:02:52.778 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:02:53.235 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:02:54.926 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:02:57.325 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:03:01.988 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:05.746 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:03:07.290 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:03:09.687 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:10.144 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:11.056 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 767ms table=orders
+2027-03-02 09:03:15.314 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:18.855 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:03:19.360 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:03:23.607 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:03:27.746 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:03:31.077 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:03:35.935 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:03:38.009 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:03:40.442 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:03:43.078 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:03:44.357 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:03:47.681 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:03:50.418 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:03:51.254 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:53.538 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:03:55.834 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:03:56.144 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:03:58.078 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:04:02.384 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:05.709 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:08.846 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:04:10.271 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:04:11.010 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:14.577 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:04:16.523 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:04:20.081 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:22.540 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:04:24.374 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:04:27.177 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 717ms table=orders
+2027-03-02 09:04:29.743 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:04:32.945 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:04:33.949 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:04:36.138 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:04:37.580 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:04:40.442 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:44.352 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:04:47.877 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:04:48.126 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:51.274 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 825ms table=orders
+2027-03-02 09:04:54.275 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:04:56.545 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:04:58.312 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 666ms table=orders
+2027-03-02 09:05:01.679 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:05:03.120 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 842ms table=orders
+2027-03-02 09:05:07.224 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:05:09.438 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:05:10.856 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:05:13.847 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:05:16.421 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:05:19.459 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:05:23.350 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:05:27.100 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:05:30.293 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:05:33.744 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 829ms table=orders
+2027-03-02 09:05:35.158 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 756ms table=orders
+2027-03-02 09:05:37.009 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 861ms table=orders
+2027-03-02 09:05:38.613 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:05:42.461 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:05:45.029 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:05:47.015 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:05:50.681 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:05:54.121 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:05:55.279 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:05:58.948 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:06:02.213 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 880ms table=orders
+2027-03-02 09:06:06.198 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 9120ms table=orders
+2027-03-02 09:06:09.070 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:06:12.929 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:06:14.541 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:06:16.048 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 626ms table=orders
+2027-03-02 09:06:20.380 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:06:24.994 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:06:28.529 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:06:31.893 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:06:34.175 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 431ms table=orders
+2027-03-02 09:06:38.836 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:06:41.919 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:06:44.654 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:06:46.360 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:06:47.290 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:06:50.809 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:06:53.855 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:06:57.632 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:06:59.561 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:07:01.419 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:07:02.577 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 774ms table=orders
+2027-03-02 09:07:06.225 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:07:07.579 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:07:10.496 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:07:12.007 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:07:13.307 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:07:16.414 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:07:18.306 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 486ms table=orders
+2027-03-02 09:07:20.923 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:07:21.346 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:07:22.704 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:07:24.431 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:07:25.750 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:07:27.871 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:07:29.331 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:07:31.938 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:07:33.597 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:07:36.005 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:07:38.918 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:07:42.828 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:07:46.255 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:07:50.914 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:07:53.279 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:07:57.614 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:08:01.806 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:08:03.410 ERROR [http-nio-8080-exec-2] c.a.c.CartController - request failed
+java.lang.NullPointerException: Cannot invoke "com.acme.cart.Item.getSku()" because "item" is null
+	at com.acme.cart.CartService.total(CartService.java:88)
+	at com.acme.cart.CartController.checkout(CartController.java:41)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:897)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2027-03-02 09:08:05.302 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:09.773 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 684ms table=orders
+2027-03-02 09:08:13.415 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:08:15.351 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 370ms table=orders
+2027-03-02 09:08:19.140 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:20.650 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:21.393 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:08:25.138 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:08:29.247 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:08:31.000 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:08:33.441 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:08:36.833 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:40.579 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:41.332 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:43.514 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:08:47.864 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:08:48.542 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:08:51.547 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:08:55.119 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:08:56.824 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:08:59.575 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:09:01.597 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:09:03.912 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:04.249 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 687ms table=orders
+2027-03-02 09:09:07.809 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 306ms table=orders
+2027-03-02 09:09:10.003 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:09:12.308 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:14.097 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:09:17.925 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:09:19.737 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:09:20.114 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 368ms table=orders
+2027-03-02 09:09:23.062 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:09:24.601 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:09:28.542 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:09:30.374 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:09:32.453 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:09:35.153 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:09:37.273 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:40.556 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 783ms table=orders
+2027-03-02 09:09:44.197 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:45.926 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:09:47.379 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:51.629 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:09:53.743 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:09:55.354 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:09:58.120 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:10:02.180 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:10:06.705 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 581ms table=orders
+2027-03-02 09:10:07.919 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 597ms table=orders
+2027-03-02 09:10:10.731 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:10:12.572 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:10:15.505 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:10:18.719 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:10:19.157 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:10:20.842 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:10:24.933 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:10:27.573 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:10:31.735 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:10:33.551 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:10:35.140 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:10:39.721 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:10:41.110 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:10:42.774 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 418ms table=orders
+2027-03-02 09:10:46.018 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:10:50.864 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:10:54.473 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:10:57.184 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:10:59.196 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:03.957 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:11:05.446 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:11:06.734 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:08.531 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:11:09.388 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:13.944 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:17.106 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:11:18.713 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:19.343 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:11:20.505 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:11:24.089 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:11:27.343 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:11:28.276 ERROR [pool-3-thread-7] c.a.p.PaymentWorker - charge failed for order 99812
+com.acme.payments.PaymentException: gateway call failed
+	at com.acme.payments.PaymentWorker.process(PaymentWorker.java:57)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at com.acme.payments.GatewayClient.charge(GatewayClient.java:212)
+	... 4 more
+2027-03-02 09:11:29.896 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:11:31.184 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:11:35.309 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:11:39.199 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:11:40.341 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 559ms table=orders
+2027-03-02 09:11:44.940 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 760ms table=orders
+2027-03-02 09:11:45.564 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 393ms table=orders
+2027-03-02 09:11:48.461 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:11:50.628 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 887ms table=orders
+2027-03-02 09:11:53.721 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:11:56.500 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:11:58.667 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:12:00.268 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:12:04.226 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 394ms table=orders
+2027-03-02 09:12:08.011 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:11.671 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:12:14.860 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:12:17.280 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 452ms table=orders
+2027-03-02 09:12:19.732 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:21.523 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:12:22.023 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:12:23.317 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:12:25.667 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:27.413 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:12:28.237 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:12:32.171 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 593ms table=orders
+2027-03-02 09:12:33.474 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:35.856 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:38.034 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:12:39.325 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 501ms table=orders
+2027-03-02 09:12:41.282 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:12:42.740 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:43.338 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:12:47.453 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 403ms table=orders
+2027-03-02 09:12:49.089 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:12:51.783 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:54.877 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:12:55.844 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:12:58.232 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:13:00.224 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:04.751 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 365ms table=orders
+2027-03-02 09:13:06.957 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:13:07.833 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 602ms table=orders
+2027-03-02 09:13:10.453 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:13:13.394 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 344ms table=orders
+2027-03-02 09:13:16.894 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:17.891 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:13:20.256 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 619ms table=orders
+2027-03-02 09:13:23.206 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:26.937 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 793ms table=orders
+2027-03-02 09:13:27.893 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:31.624 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:33.733 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:13:34.441 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:13:35.616 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:13:36.727 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:13:39.685 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:13:42.247 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 482ms table=orders
+2027-03-02 09:13:43.828 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:13:46.636 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:13:50.052 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 470ms table=orders
+2027-03-02 09:13:51.736 ERROR [http-nio-8080-exec-9] c.a.c.CartController - request failed
+java.lang.NullPointerException: Cannot invoke "com.acme.cart.Item.getSku()" because "item" is null
+	at com.acme.cart.CartService.total(CartService.java:88)
+	at com.acme.cart.CartController.checkout(CartController.java:41)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:897)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2027-03-02 09:13:53.007 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:13:55.542 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:13:59.152 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:14:01.775 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:14:02.695 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:14:06.406 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:14:09.296 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:12.384 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:14:13.501 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:14:14.818 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 485ms table=orders
+2027-03-02 09:14:17.827 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:20.148 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:14:23.567 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:25.603 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:29.650 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 769ms table=orders
+2027-03-02 09:14:32.238 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:14:33.181 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:14:35.869 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:14:39.350 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:14:42.207 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:46.281 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:14:50.811 INFO  [http-nio-8080-exec-6] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:14:54.944 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:14:55.992 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:14:57.582 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:14:59.618 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:15:03.630 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:15:05.974 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:15:08.862 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:15:10.040 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:15:13.004 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:15:14.829 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:15:16.077 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:15:17.722 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:15:20.771 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:15:24.899 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:15:25.357 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:15:26.596 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:15:30.079 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 544ms table=orders
+2027-03-02 09:15:31.803 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:15:35.154 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:15:37.302 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:15:38.374 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:15:39.765 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:15:40.345 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:15:44.819 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:15:47.657 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:15:50.501 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:15:53.160 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:15:54.127 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:15:56.880 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 636ms table=orders
+2027-03-02 09:16:00.680 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:16:03.442 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:16:07.530 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:16:10.504 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:16:13.118 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:16:17.899 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:16:21.601 WARN  [db-pool-3] c.a.d.QueryLogger - slow query took 869ms table=orders
+2027-03-02 09:16:25.821 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 536ms table=orders
+2027-03-02 09:16:28.902 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:16:32.828 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:16:35.549 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:16:37.053 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:16:38.256 INFO  [http-nio-8080-exec-3] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:16:42.753 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 351ms table=orders
+2027-03-02 09:16:45.413 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - POST /api/cart 200
+2027-03-02 09:16:49.307 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:16:53.050 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:16:57.648 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:17:01.558 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:17:03.151 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:17:05.945 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - POST /api/items 200
+2027-03-02 09:17:06.267 INFO  [http-nio-8080-exec-9] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:17:07.791 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/items 200
+2027-03-02 09:17:10.341 INFO  [http-nio-8080-exec-4] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:17:13.128 WARN  [db-pool-4] c.a.d.QueryLogger - slow query took 404ms table=orders
+2027-03-02 09:17:17.053 WARN  [db-pool-1] c.a.d.QueryLogger - slow query took 365ms table=orders
+2027-03-02 09:17:21.521 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:17:23.257 INFO  [http-nio-8080-exec-7] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:17:26.657 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:17:29.347 WARN  [db-pool-2] c.a.d.QueryLogger - slow query took 517ms table=orders
+2027-03-02 09:17:30.427 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:17:34.594 INFO  [http-nio-8080-exec-2] c.a.w.AccessLog - GET /api/cart 200
+2027-03-02 09:17:36.701 INFO  [http-nio-8080-exec-5] c.a.w.AccessLog - POST /api/user 200
+2027-03-02 09:17:38.852 INFO  [http-nio-8080-exec-8] c.a.w.AccessLog - GET /api/user 200
+2027-03-02 09:17:40.413 INFO  [http-nio-8080-exec-1] c.a.w.AccessLog - GET /api/cart 200

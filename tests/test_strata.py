@@ -250,3 +250,15 @@ def test_repeated_sentences_are_discounted():
     res = compact(msgs)
     assert res.tokens_after < res.tokens_before * 0.6
     assert "8443" in json.dumps(res.messages)
+
+
+def test_adaptive_ceiling_never_exceeds_and_can_stop_early():
+    loose = compact(convo(), ratio=0.9)
+    natural = compact(convo())
+    assert loose.tokens_after == natural.tokens_after       # ceiling above natural size: adaptive stops
+    filled = compact(convo(), ratio=0.9, fill=True)
+    assert filled.tokens_after > natural.tokens_after        # fill spends it
+    tight = compact(convo(), ratio=0.1)
+    assert tight.tokens_after <= tight.tokens_before * 0.1 + 60
+    impossible = compact(convo(), ratio=0.02)   # recent turns are protected: reported, not mangled
+    assert impossible.over_budget

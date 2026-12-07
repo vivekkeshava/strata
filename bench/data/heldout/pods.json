@@ -1,0 +1,1372 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "metadata": {
+        "name": "web-1a464-gcjbe",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-108",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T04:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-56441-chbbe",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-157",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-4f97f-edkda",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-31",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T00:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-c7205-ecfkd",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-94",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-ef4e3-jkghj",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-205",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-736d5-ccejf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-6-128",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-c39f8-jhjhf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-35",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T01:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-50bd6-fbkja",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-76",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T05:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-1dec4-bjahf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-6-93",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T01:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-ca491-gegac",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-2-192",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T07:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-5fa83-fhfjb",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-2-73",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T01:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-c921b-dechd",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-4-202",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-96ec6-fjjfc",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-185",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T06:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-c7bdc-abehc",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-16",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": false,
+            "restartCount": 17,
+            "state": {
+              "waiting": {
+                "reason": "CrashLoopBackOff"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-3b561-fkagf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-13",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-2bbd4-djgjb",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-61",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-9e794-keaff",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-4-35",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-731cd-jhggb",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-4-206",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T06:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-3783d-eahfg",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-110",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-5d52f-jaaag",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-202",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-ec79a-ddgke",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-6-182",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-67ae9-bkefg",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-223",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-867a5-hkjaf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-241",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.1-rc3"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.1-rc3"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-dfac4-dedfk",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-5-198",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T00:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-88b3d-hhakd",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-160",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-cf1d9-kdede",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-2-193",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-52639-cgbec",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-13",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-aa893-babhk",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-8-175",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-6c5b3-jgceh",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-8-17",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T08:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-56c9c-abgej",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-89",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T04:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-39f7f-kcdae",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-7-147",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T04:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-82a3f-fkhah",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-9-26",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0",
+            "lastState": {
+              "terminated": {
+                "reason": "OOMKilled",
+                "exitCode": 137
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-a4b25-cchaa",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-73",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T04:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-71bf6-kkcgf",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-223",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T04:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-51abc-jjhbj",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-8-189",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T06:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "web-9b964-kkcac",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "web"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-6-105",
+        "containers": [
+          {
+            "name": "web",
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "web",
+            "ready": true,
+            "restartCount": 2,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T02:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/web:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "api-64cbc-ceeee",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "api"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-1-148",
+        "containers": [
+          {
+            "name": "api",
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "api",
+            "ready": true,
+            "restartCount": 0,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/api:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "worker-9d333-dkhfd",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "worker"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-8-89",
+        "containers": [
+          {
+            "name": "worker",
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "worker",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T06:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/worker:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "payments-1fe5e-kakaj",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "payments"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-4-128",
+        "containers": [
+          {
+            "name": "payments",
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "payments",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T01:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/payments:2.4.0"
+          }
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "name": "search-4caa9-khfbd",
+        "namespace": "prod-east",
+        "labels": {
+          "app": "search"
+        }
+      },
+      "spec": {
+        "nodeName": "ip-10-1-3-201",
+        "containers": [
+          {
+            "name": "search",
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "containerStatuses": [
+          {
+            "name": "search",
+            "ready": true,
+            "restartCount": 1,
+            "state": {
+              "running": {
+                "startedAt": "2027-03-01T03:00:00Z"
+              }
+            },
+            "image": "registry.acme.io/search:2.4.0"
+          }
+        ]
+      }
+    }
+  ]
+}

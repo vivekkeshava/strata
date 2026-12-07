@@ -24,6 +24,7 @@ def main(argv=None) -> int:
     c.add_argument("--budget", type=int)
     c.add_argument("--lam", type=float, default=0.004)
     c.add_argument("--min-fidelity", type=float, default=0.5)
+    c.add_argument("--fill", action="store_true", help="spend the whole budget/ratio")
     c.add_argument("--query")
     c.add_argument("--protect-recent", type=int, default=2)
     c.add_argument("--store")
@@ -41,7 +42,7 @@ def main(argv=None) -> int:
             data = json.load(f)
         msgs = data["messages"] if isinstance(data, dict) else data
         store = Store(a.store)
-        res = compact(msgs, budget=a.budget, ratio=a.ratio, lam=a.lam, min_fidelity=a.min_fidelity, query=a.query,
+        res = compact(msgs, budget=a.budget, ratio=a.ratio, lam=a.lam, min_fidelity=a.min_fidelity, fill=a.fill, query=a.query,
                       protect_recent=a.protect_recent, store=store)
         store.save()
         out = json.dumps(res.messages, ensure_ascii=False, indent=1)

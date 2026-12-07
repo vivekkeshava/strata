@@ -17,7 +17,22 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 DATA = HERE / "data"
-REPO = Path(os.path.expanduser("~/openalgo"))
+CACHE = HERE / ".cache"
+OPENALGO = ("https://github.com/marketcalls/openalgo", "f07c112e9a8f853e44dd39dbdf2c61ac00b9d1f7")
+
+
+def fetch_repo(url, sha, depth=120):
+    """Shallow-fetch a public repo at a pinned commit, so the corpus is reproducible."""
+    dest = CACHE / url.rstrip("/").split("/")[-1]
+    if not (dest / ".git").exists():
+        dest.mkdir(parents=True, exist_ok=True)
+        for cmd in (["git", "init", "-q"], ["git", "fetch", "-q", "--depth", str(depth), url, sha],
+                    ["git", "checkout", "-q", "FETCH_HEAD"]):
+            subprocess.run(cmd, cwd=dest, check=True)
+    return dest
+
+
+REPO = None  # set in main()
 SAMPLE = HERE / "fixtures" / "sampleproj"
 ENV = dict(os.environ, PATH=f"{HERE.parent / '.venv/bin'}:{os.environ['PATH']}", NO_COLOR="1")
 rnd = random.Random(42)
@@ -239,6 +254,8 @@ def s6():
 
 
 def main():
+    global REPO
+    REPO = fetch_repo(*OPENALGO)
     DATA.mkdir(exist_ok=True)
     out = {}
     for name, fn in [("s1_tests", s1), ("s2_incident", s2), ("s3_repo", s3), ("s4_data", s4),

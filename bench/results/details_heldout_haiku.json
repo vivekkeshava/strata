@@ -1,0 +1,86 @@
+{
+ "strata|h1_flask": {
+  "tokens": 6776,
+  "ms": 28.94670801470056,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h2_javalog": {
+  "tokens": 3639,
+  "ms": 18.997833016328514,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h3_k8s": {
+  "tokens": 1161,
+  "ms": 11.285083019174635,
+  "survival": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "strata|h4_csv": {
+  "tokens": 456,
+  "ms": 8.657332975417376,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h5_review": {
+  "tokens": 4670,
+  "ms": 13.03370896494016,
+  "survival": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h6_support": {
+  "tokens": 489,
+  "ms": 2.029834024142474,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h7_iterdebug": {
+  "tokens": 762,
+  "ms": 9.351874992717057,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

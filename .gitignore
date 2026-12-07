@@ -4,3 +4,4 @@ __pycache__/
 bench/.llm_cache.json
 bench/results/contexts/
 .pytest_cache/
+bench/.cache/

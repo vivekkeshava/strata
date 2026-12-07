@@ -52,18 +52,20 @@ def _norm_lines(text: str) -> set:
 
 
 def compact(messages: List[dict], *, budget: Optional[int] = None, ratio: Optional[float] = None,
-            lam: float = 0.004, min_fidelity: float = 0.5, query: Optional[str] = None, protect_recent: int = 2,
+            lam: float = 0.004, min_fidelity: float = 0.5, fill: bool = False, query: Optional[str] = None, protect_recent: int = 2,
             min_unit_tokens: int = 60, count: Optional[TokenCounter] = None,
             store: Optional[Store] = None) -> CompactResult:
     """Compact a chat transcript.
 
-    budget / ratio: target size for compressible text (absolute tokens, or a
-        fraction of the original). If neither is given, Strata runs in
-        *price mode*: it keeps upgrading renditions while the value gained per
-        token is above ``lam``. Lower ``lam`` = keep more. In price mode no
-        unit drops below ``min_fidelity`` (share of its salient content kept),
-        so large outputs are thinned, never reduced to a gist, unless a budget
-        forces it.
+    Adaptive by default: Strata keeps buying detail (upgrading renditions)
+    while the value gained per extra token is above ``lam``, so each
+    conversation gets the size its content deserves. Lower ``lam`` = keep more.
+    No unit drops below ``min_fidelity`` (share of its novel salient content
+    kept) unless a ceiling forces it, so large outputs get thinned, not gisted.
+
+    budget / ratio: an optional *ceiling* (absolute tokens, or a fraction of
+        the original). Adaptive mode may stop well below it.
+    fill: spend the whole ceiling instead of stopping at ``lam``.
     query: what the next model call is about; defaults to the last user turn.
     store: where originals go so elided content can be recalled losslessly.
     """
@@ -132,13 +134,17 @@ def compact(messages: List[dict], *, budget: Optional[int] = None, ratio: Option
     for p in plans:
         p.choice = p.floor
     target = budget if budget is not None else (int(before * ratio) if ratio is not None else None)
-    if target is None and min_fidelity > 0:
+    if min_fidelity > 0:
+        floors = [p.choice for p in plans]
         for p in plans:
             ok = [i for i, r in enumerate(p.ladder) if r.fidelity >= min_fidelity]
             if ok:
                 p.choice = min(p.choice, max(ok))
+        if target is not None and sum(p.ladder[p.choice].tokens for p in plans) > target:
+            for p, f in zip(plans, floors):   # quality floor doesn't fit: let the ceiling win
+                p.choice = f
     used = sum(p.ladder[p.choice].tokens for p in plans)
-    _allocate(plans, target, lam, used)
+    _allocate(plans, target, None if fill else lam, used)
 
     reps = [(p.unit, p.ladder[p.choice].text) for p in plans if p.choice != 0]
     out = apply_units(messages, reps)
@@ -192,7 +198,7 @@ def _dedupe(plans: List[Plan], count: TokenCounter) -> None:
                 break
 
 
-def _allocate(plans: List[Plan], target: Optional[int], lam: float, used: int) -> None:
+def _allocate(plans: List[Plan], target: Optional[int], lam: Optional[float], used: int) -> None:
     """Greedy multiple-choice knapsack on value-per-token.
 
     value(unit, rendition) = weight(unit) * fidelity(rendition). Each step takes
@@ -233,10 +239,9 @@ def _allocate(plans: List[Plan], target: Optional[int], lam: float, used: int) -
             if cur_best:
                 heapq.heappush(heap, (-cur_best[0], i, cur_best[1], cur_best[2]))
             continue
-        if target is None:
-            if -g < lam:
-                break
-        elif used + dt > target:
+        if lam is not None and -g < lam:
+            break
+        if target is not None and used + dt > target:
             # doesn't fit: try a smaller upgrade of the same unit
             s = best_step(i, cap=target - used)
             if s:
