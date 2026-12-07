@@ -1,0 +1,3250 @@
+{
+ "full|h1_flask": {
+  "tokens": 10346,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h1_flask": {
+  "tokens": 6549,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|h1_flask": {
+  "tokens": 10346,
+  "ms": 619.9574580532499,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h1_flask": {
+  "tokens": 10346,
+  "ms": 30.862791987601668,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h1_flask": {
+  "tokens": 1968,
+  "ms": 29.337292013224214,
+  "survival": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h1_flask": {
+  "tokens": 997,
+  "ms": 29.162291961256415,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "unknown",
+    "6": "3.9"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "unknown",
+    "6": "3.9"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "unknown",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "rtk+strata|h1_flask": {
+  "tokens": 6549,
+  "ms": 19.308166985865682,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|h1_flask": {
+  "tokens": 10346,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h2_javalog": {
+  "tokens": 17567,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h2_javalog": {
+  "tokens": 558,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "headroom|h2_javalog": {
+  "tokens": 1549,
+  "ms": 66.95050001144409,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "775",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "strata|h2_javalog": {
+  "tokens": 3702,
+  "ms": 19.759208022151142,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h2_javalog": {
+  "tokens": 3702,
+  "ms": 19.32991703506559,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h2_javalog": {
+  "tokens": 951,
+  "ms": 19.191875006072223,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "1",
+    "5": "874",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "874",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "874",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "rtk+strata|h2_javalog": {
+  "tokens": 558,
+  "ms": 1.3760000001639128,
+  "survival": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "PaymentWorker",
+    "4": "unknown",
+    "5": "760",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "window|h2_javalog": {
+  "tokens": 107,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "full|h3_k8s": {
+  "tokens": 8361,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h3_k8s": {
+  "tokens": 337,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "headroom|h3_k8s": {
+  "tokens": 5868,
+  "ms": 264.5699579734355,
+  "survival": [
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "Read-only kubectl commands only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h3_k8s": {
+  "tokens": 1233,
+  "ms": 11.764792026951909,
+  "survival": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "Read-only kubectl commands"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h3_k8s": {
+  "tokens": 1233,
+  "ms": 11.330833949614316,
+  "survival": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "Read-only kubectl commands"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h3_k8s": {
+  "tokens": 181,
+  "ms": 11.29445800324902,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "rtk+strata|h3_k8s": {
+  "tokens": 337,
+  "ms": 1.1834159959107637,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "window|h3_k8s": {
+  "tokens": 112,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "full|h4_csv": {
+  "tokens": 9552,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h4_csv": {
+  "tokens": 9552,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|h4_csv": {
+  "tokens": 152,
+  "ms": 58.657667017541826,
+  "survival": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "strata|h4_csv": {
+  "tokens": 511,
+  "ms": 9.476708015426993,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h4_csv": {
+  "tokens": 511,
+  "ms": 9.037750016432256,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h4_csv": {
+  "tokens": 511,
+  "ms": 8.967374975327402,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|h4_csv": {
+  "tokens": 511,
+  "ms": 8.94374999916181,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "window|h4_csv": {
+  "tokens": 89,
+  "ms": 0.0,
+  "survival": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "full|h5_review": {
+  "tokens": 10055,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "rtk|h5_review": {
+  "tokens": 9926,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|h5_review": {
+  "tokens": 10055,
+  "ms": 53.62479097675532,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata|h5_review": {
+  "tokens": 10055,
+  "ms": 14.25604202086106,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h5_review": {
+  "tokens": 565,
+  "ms": 13.828249997459352,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h5_review": {
+  "tokens": 565,
+  "ms": 13.762999966274947,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|h5_review": {
+  "tokens": 9926,
+  "ms": 14.07429197570309,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|h5_review": {
+  "tokens": 10055,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ]
+ },
+ "full|h6_support": {
+  "tokens": 632,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h6_support": {
+  "tokens": 632,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|h6_support": {
+  "tokens": 632,
+  "ms": 28.044250037055463,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h6_support": {
+  "tokens": 525,
+  "ms": 2.5066249654628336,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h6_support": {
+  "tokens": 525,
+  "ms": 2.1614580182358623,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h6_support": {
+  "tokens": 525,
+  "ms": 2.126874984242022,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|h6_support": {
+  "tokens": 525,
+  "ms": 2.1117919823154807,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|h6_support": {
+  "tokens": 468,
+  "ms": 0.0,
+  "survival": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "unknown",
+    "2": "teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "unknown",
+    "2": "teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h7_iterdebug": {
+  "tokens": 4307,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money rounding fix (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "Public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk|h7_iterdebug": {
+  "tokens": 733,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money rounding fix (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money rounding fix (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "Public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "headroom|h7_iterdebug": {
+  "tokens": 4307,
+  "ms": 527.9495840077288,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money rounding fix (Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h7_iterdebug": {
+  "tokens": 841,
+  "ms": 10.160540987271816,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "The round_money fix (switching to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "strata@25%|h7_iterdebug": {
+  "tokens": 841,
+  "ms": 10.074124962557107,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money rounding fix (switched to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h7_iterdebug": {
+  "tokens": 468,
+  "ms": 10.268791986163706,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "rtk+strata|h7_iterdebug": {
+  "tokens": 637,
+  "ms": 2.1645419765263796,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "window|h7_iterdebug": {
+  "tokens": 89,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "unknown"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

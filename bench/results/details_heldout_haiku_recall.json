@@ -1,0 +1,1648 @@
+{
+ "full|h1_flask": {
+  "tokens": 10253,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "12",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h1_flask": {
+  "tokens": 6776,
+  "ms": 29.358332976698875,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   },
+   {
+    "1": "560c119e3dc33b35b9c57172fae521d99c2a1421",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h1_flask": {
+  "tokens": 1887,
+  "ms": 28.793000034056604,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9"
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h1_flask": {
+  "tokens": 933,
+  "ms": 28.774875041563064,
+  "survival": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "3",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "1267",
+    "4": "41",
+    "5": "__repr__",
+    "6": "3.9",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h2_javalog": {
+  "tokens": 17504,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h2_javalog": {
+  "tokens": 3639,
+  "ms": 19.093249982688576,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h2_javalog": {
+  "tokens": 3639,
+  "ms": 18.972915946505964,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h2_javalog": {
+  "tokens": 892,
+  "ms": 18.906917015556246,
+  "survival": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "874",
+    "6": "99812"
+   },
+   {
+    "1": "java.net.SocketTimeoutException",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "3",
+    "5": "9120",
+    "6": "99812",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "212",
+    "3": "pool-3-thread-7",
+    "4": "unknown",
+    "5": "874",
+    "6": "99812"
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "full|h3_k8s": {
+  "tokens": 8288,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "Read-only"
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "worker-867a5-hkjaf",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h3_k8s": {
+  "tokens": 1161,
+  "ms": 11.20466599240899,
+  "survival": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "web-736d5-ccejf",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "web-736d5-ccejf",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "strata@25%|h3_k8s": {
+  "tokens": 1161,
+  "ms": 11.137666995637119,
+  "survival": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "web-736d5-ccejf",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "payments-c7bdc-abehc",
+    "2": "17",
+    "3": "web-736d5-ccejf",
+    "4": "OOMKilled",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ]
+ },
+ "strata@10%|h3_k8s": {
+  "tokens": 108,
+  "ms": 11.150792008265853,
+  "survival": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "17",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "ip-10-1-6-128",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "17",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "unknown",
+    "6": "read-only",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "OOMKilled",
+    "5": "ip-10-1-6-128",
+    "6": "read-only",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h4_csv": {
+  "tokens": 9497,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "2",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h4_csv": {
+  "tokens": 456,
+  "ms": 8.817875001113862,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h4_csv": {
+  "tokens": 456,
+  "ms": 8.716707990970463,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h4_csv": {
+  "tokens": 456,
+  "ms": 8.690791029948741,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "SKU-1021",
+    "6": "date, region, sku, units, revenue_usd"
+   },
+   {
+    "1": "SKU-7777",
+    "2": "2027-02-10",
+    "3": "unknown",
+    "4": "950",
+    "5": "SKU-1021",
+    "6": "date,region,sku,units,revenue_usd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h5_review": {
+  "tokens": 10006,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "37",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "tests/test_reqctx.py",
+    "3": "4",
+    "4": "38",
+    "5": "3.1",
+    "6": "Backwards compatibility"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h5_review": {
+  "tokens": 4670,
+  "ms": 13.709958991967142,
+  "survival": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "David Lord",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility",
+    "_recalled": true
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h5_review": {
+  "tokens": 516,
+  "ms": 13.582666986621916,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "Backwards compatibility",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h5_review": {
+  "tokens": 516,
+  "ms": 13.543999986723065,
+  "survival": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "unknown",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "backwards compatibility"
+   },
+   {
+    "1": "David Lord",
+    "2": "unknown",
+    "3": "unknown",
+    "4": "unknown",
+    "5": "3.1",
+    "6": "Backwards compatibility",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "full|h6_support": {
+  "tokens": 596,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h6_support": {
+  "tokens": 489,
+  "ms": 2.094874973408878,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h6_support": {
+  "tokens": 489,
+  "ms": 1.9829999655485153,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@10%|h6_support": {
+  "tokens": 489,
+  "ms": 1.9638339872471988,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   },
+   {
+    "1": "ORD-7731-QX",
+    "2": "ceramic teapot",
+    "3": "$86.40",
+    "4": "j.reyes@acme-partners.com",
+    "5": "42 Wallaby Way, Sydney",
+    "6": "April 3rd"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "full|h7_iterdebug": {
+  "tokens": 4248,
+  "ms": 0.0,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (Decimal ROUND_HALF_UP fix for test_round_money_half_up)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money rounding fix (switching to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata|h7_iterdebug": {
+  "tokens": 782,
+  "ms": 9.469374956097454,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures",
+    "_recalled": true
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "strata@25%|h7_iterdebug": {
+  "tokens": 782,
+  "ms": 9.289000008720905,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "public function signatures",
+    "_recalled": true
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures",
+    "_recalled": true
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money rounding fix (switched to Decimal ROUND_HALF_UP)",
+    "5": "unknown",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "strata@10%|h7_iterdebug": {
+  "tokens": 499,
+  "ms": 9.24341700738296,
+  "survival": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "answers": [
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   },
+   {
+    "1": "3",
+    "2": "test_invoice_total",
+    "3": "30 passed in 0.01s",
+    "4": "round_money (switched to Decimal ROUND_HALF_UP)",
+    "5": "23.87",
+    "6": "The public function signatures"
+   }
+  ],
+  "qa": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

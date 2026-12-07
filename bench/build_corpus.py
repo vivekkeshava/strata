@@ -41,7 +41,10 @@ rnd = random.Random(42)
 def sh(cmd, cwd):
     r = subprocess.run(cmd, cwd=cwd, shell=True, capture_output=True, text=True, env=ENV)
     out = r.stdout + r.stderr
-    return re.sub(r"\[full output: [^\]]*\]\n?", "", out).strip()
+    out = re.sub(r"\[full output: [^\]]*\]\n?", "", out).strip()
+    # normalise machine-specific paths so the corpus is identical everywhere
+    out = out.replace(str(HERE.parent / ".venv"), "/work/venv").replace(str(HERE.parent), "/work/strata")
+    return out.replace(os.path.expanduser("~"), "/home/user")
 
 
 def tool(name, raw_cmd, rtk_cmd, cwd):

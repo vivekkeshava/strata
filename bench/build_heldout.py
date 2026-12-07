@@ -247,9 +247,9 @@ def h7():
             tp = d / "tests" / "test_calc.py"
             tp.write_text(tp.read_text().replace("== 23.92", "== 23.87"))
         runs.append(tool("bash", "python -m pytest -v -p no:cacheprovider", "rtk pytest -v", d))
-        runs[-1]["raw"] = runs[-1]["raw"].replace(str(d), "/work/sampleproj")
-        if runs[-1]["rtk"]:
-            runs[-1]["rtk"] = runs[-1]["rtk"].replace(str(d), "/work/sampleproj")
+        for k in ("raw", "rtk"):
+            if runs[-1][k]:
+                runs[-1][k] = runs[-1][k].replace(f"/work/strata/bench/.cache/iter{i}", "/work/sampleproj")
     summ = [re.search(r"=+ (.*?) in [\d.]+s", r["raw"]).group(1) for r in runs]
     m = [U("Fix the failing tests in sampleproj one at a time, re-running the suite after each fix. "
            "Keep the public function signatures unchanged."),
