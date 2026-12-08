@@ -173,7 +173,7 @@
    true
   ]
  },
- "strata|h1_flask": {
+ "ctxladder|h1_flask": {
   "tokens": 10346,
   "ms": 30.862791987601668,
   "survival": [
@@ -231,7 +231,7 @@
    true
   ]
  },
- "strata@25%|h1_flask": {
+ "ctxladder@25%|h1_flask": {
   "tokens": 1968,
   "ms": 29.337292013224214,
   "survival": [
@@ -289,7 +289,7 @@
    true
   ]
  },
- "strata@10%|h1_flask": {
+ "ctxladder@10%|h1_flask": {
   "tokens": 997,
   "ms": 29.162291961256415,
   "survival": [
@@ -347,7 +347,7 @@
    true
   ]
  },
- "rtk+strata|h1_flask": {
+ "rtk+ctxladder|h1_flask": {
   "tokens": 6549,
   "ms": 19.308166985865682,
   "survival": [
@@ -637,7 +637,7 @@
    true
   ]
  },
- "strata|h2_javalog": {
+ "ctxladder|h2_javalog": {
   "tokens": 3702,
   "ms": 19.759208022151142,
   "survival": [
@@ -695,7 +695,7 @@
    true
   ]
  },
- "strata@25%|h2_javalog": {
+ "ctxladder@25%|h2_javalog": {
   "tokens": 3702,
   "ms": 19.32991703506559,
   "survival": [
@@ -753,7 +753,7 @@
    true
   ]
  },
- "strata@10%|h2_javalog": {
+ "ctxladder@10%|h2_javalog": {
   "tokens": 951,
   "ms": 19.191875006072223,
   "survival": [
@@ -811,7 +811,7 @@
    true
   ]
  },
- "rtk+strata|h2_javalog": {
+ "rtk+ctxladder|h2_javalog": {
   "tokens": 558,
   "ms": 1.3760000001639128,
   "survival": [
@@ -1101,7 +1101,7 @@
    true
   ]
  },
- "strata|h3_k8s": {
+ "ctxladder|h3_k8s": {
   "tokens": 1233,
   "ms": 11.764792026951909,
   "survival": [
@@ -1159,7 +1159,7 @@
    true
   ]
  },
- "strata@25%|h3_k8s": {
+ "ctxladder@25%|h3_k8s": {
   "tokens": 1233,
   "ms": 11.330833949614316,
   "survival": [
@@ -1217,7 +1217,7 @@
    true
   ]
  },
- "strata@10%|h3_k8s": {
+ "ctxladder@10%|h3_k8s": {
   "tokens": 181,
   "ms": 11.29445800324902,
   "survival": [
@@ -1275,7 +1275,7 @@
    true
   ]
  },
- "rtk+strata|h3_k8s": {
+ "rtk+ctxladder|h3_k8s": {
   "tokens": 337,
   "ms": 1.1834159959107637,
   "survival": [
@@ -1565,7 +1565,7 @@
    false
   ]
  },
- "strata|h4_csv": {
+ "ctxladder|h4_csv": {
   "tokens": 511,
   "ms": 9.476708015426993,
   "survival": [
@@ -1623,7 +1623,7 @@
    true
   ]
  },
- "strata@25%|h4_csv": {
+ "ctxladder@25%|h4_csv": {
   "tokens": 511,
   "ms": 9.037750016432256,
   "survival": [
@@ -1681,7 +1681,7 @@
    true
   ]
  },
- "strata@10%|h4_csv": {
+ "ctxladder@10%|h4_csv": {
   "tokens": 511,
   "ms": 8.967374975327402,
   "survival": [
@@ -1739,7 +1739,7 @@
    true
   ]
  },
- "rtk+strata|h4_csv": {
+ "rtk+ctxladder|h4_csv": {
   "tokens": 511,
   "ms": 8.94374999916181,
   "survival": [
@@ -2029,7 +2029,7 @@
    true
   ]
  },
- "strata|h5_review": {
+ "ctxladder|h5_review": {
   "tokens": 10055,
   "ms": 14.25604202086106,
   "survival": [
@@ -2087,7 +2087,7 @@
    true
   ]
  },
- "strata@25%|h5_review": {
+ "ctxladder@25%|h5_review": {
   "tokens": 565,
   "ms": 13.828249997459352,
   "survival": [
@@ -2145,7 +2145,7 @@
    true
   ]
  },
- "strata@10%|h5_review": {
+ "ctxladder@10%|h5_review": {
   "tokens": 565,
   "ms": 13.762999966274947,
   "survival": [
@@ -2203,7 +2203,7 @@
    true
   ]
  },
- "rtk+strata|h5_review": {
+ "rtk+ctxladder|h5_review": {
   "tokens": 9926,
   "ms": 14.07429197570309,
   "survival": [
@@ -2493,7 +2493,7 @@
    true
   ]
  },
- "strata|h6_support": {
+ "ctxladder|h6_support": {
   "tokens": 525,
   "ms": 2.5066249654628336,
   "survival": [
@@ -2551,7 +2551,7 @@
    true
   ]
  },
- "strata@25%|h6_support": {
+ "ctxladder@25%|h6_support": {
   "tokens": 525,
   "ms": 2.1614580182358623,
   "survival": [
@@ -2609,7 +2609,7 @@
    true
   ]
  },
- "strata@10%|h6_support": {
+ "ctxladder@10%|h6_support": {
   "tokens": 525,
   "ms": 2.126874984242022,
   "survival": [
@@ -2667,7 +2667,7 @@
    true
   ]
  },
- "rtk+strata|h6_support": {
+ "rtk+ctxladder|h6_support": {
   "tokens": 525,
   "ms": 2.1117919823154807,
   "survival": [
@@ -2957,7 +2957,7 @@
    true
   ]
  },
- "strata|h7_iterdebug": {
+ "ctxladder|h7_iterdebug": {
   "tokens": 841,
   "ms": 10.160540987271816,
   "survival": [
@@ -3015,7 +3015,7 @@
    true
   ]
  },
- "strata@25%|h7_iterdebug": {
+ "ctxladder@25%|h7_iterdebug": {
   "tokens": 841,
   "ms": 10.074124962557107,
   "survival": [
@@ -3073,7 +3073,7 @@
    true
   ]
  },
- "strata@10%|h7_iterdebug": {
+ "ctxladder@10%|h7_iterdebug": {
   "tokens": 468,
   "ms": 10.268791986163706,
   "survival": [
@@ -3131,7 +3131,7 @@
    true
   ]
  },
- "rtk+strata|h7_iterdebug": {
+ "rtk+ctxladder|h7_iterdebug": {
   "tokens": 637,
   "ms": 2.1645419765263796,
   "survival": [

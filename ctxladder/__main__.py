@@ -1,8 +1,8 @@
 """CLI.
 
-  strata compact convo.json [-o out.json] [--ratio 0.4 | --budget 8000 | --lam 0.004] [--store s.json]
-  some-command | strata pipe [--ratio 0.4] [--query "why did it fail"]
-  strata recall <ref> --store s.json [--grep REGEX]
+  ctxladder compact convo.json [-o out.json] [--ratio 0.4 | --budget 8000 | --lam 0.004] [--store s.json]
+  some-command | ctxladder pipe [--ratio 0.4] [--query "why did it fail"]
+  ctxladder recall <ref> --store s.json [--grep REGEX]
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from .store import Store
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(prog="strata")
+    ap = argparse.ArgumentParser(prog="ctxladder")
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("compact", help="compact a JSON list of chat messages")
     c.add_argument("file")
@@ -50,7 +50,7 @@ def main(argv=None) -> int:
             open(a.out, "w", encoding="utf-8").write(out)
         else:
             print(out)
-        print(f"strata: {res.tokens_before} -> {res.tokens_after} tokens "
+        print(f"ctxladder: {res.tokens_before} -> {res.tokens_after} tokens "
               f"({100 * (1 - res.ratio):.1f}% saved) levels={res.levels} "
               f"{res.elapsed_ms:.0f}ms", file=sys.stderr)
     elif a.cmd == "pipe":

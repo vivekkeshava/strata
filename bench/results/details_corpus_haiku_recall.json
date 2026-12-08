@@ -57,7 +57,7 @@
    true
   ]
  },
- "strata|s1_tests": {
+ "ctxladder|s1_tests": {
   "tokens": 1499,
   "ms": 4.326542024500668,
   "survival": [
@@ -115,7 +115,7 @@
    true
   ]
  },
- "strata@25%|s1_tests": {
+ "ctxladder@25%|s1_tests": {
   "tokens": 415,
   "ms": 3.932915977202356,
   "survival": [
@@ -176,7 +176,7 @@
    true
   ]
  },
- "strata@10%|s1_tests": {
+ "ctxladder@10%|s1_tests": {
   "tokens": 305,
   "ms": 3.895708010531962,
   "survival": [
@@ -295,7 +295,7 @@
    true
   ]
  },
- "strata|s2_incident": {
+ "ctxladder|s2_incident": {
   "tokens": 1078,
   "ms": 36.618374986574054,
   "survival": [
@@ -353,7 +353,7 @@
    true
   ]
  },
- "strata@25%|s2_incident": {
+ "ctxladder@25%|s2_incident": {
   "tokens": 1078,
   "ms": 36.48845903808251,
   "survival": [
@@ -411,7 +411,7 @@
    true
   ]
  },
- "strata@10%|s2_incident": {
+ "ctxladder@10%|s2_incident": {
   "tokens": 1078,
   "ms": 36.49412497179583,
   "survival": [
@@ -527,7 +527,7 @@
    true
   ]
  },
- "strata|s3_repo": {
+ "ctxladder|s3_repo": {
   "tokens": 8547,
   "ms": 65.14433299889788,
   "survival": [
@@ -585,7 +585,7 @@
    true
   ]
  },
- "strata@25%|s3_repo": {
+ "ctxladder@25%|s3_repo": {
   "tokens": 4190,
   "ms": 65.4593330109492,
   "survival": [
@@ -646,7 +646,7 @@
    true
   ]
  },
- "strata@10%|s3_repo": {
+ "ctxladder@10%|s3_repo": {
   "tokens": 1907,
   "ms": 65.25329203577712,
   "survival": [
@@ -765,7 +765,7 @@
    true
   ]
  },
- "strata|s4_data": {
+ "ctxladder|s4_data": {
   "tokens": 3541,
   "ms": 27.768999978434294,
   "survival": [
@@ -825,7 +825,7 @@
    true
   ]
  },
- "strata@25%|s4_data": {
+ "ctxladder@25%|s4_data": {
   "tokens": 3541,
   "ms": 27.59329101536423,
   "survival": [
@@ -885,7 +885,7 @@
    true
   ]
  },
- "strata@10%|s4_data": {
+ "ctxladder@10%|s4_data": {
   "tokens": 2422,
   "ms": 27.473375026602298,
   "survival": [
@@ -1004,7 +1004,7 @@
    true
   ]
  },
- "strata|s5_longchat": {
+ "ctxladder|s5_longchat": {
   "tokens": 3425,
   "ms": 13.110957981552929,
   "survival": [
@@ -1062,7 +1062,7 @@
    true
   ]
  },
- "strata@25%|s5_longchat": {
+ "ctxladder@25%|s5_longchat": {
   "tokens": 702,
   "ms": 12.901459005661309,
   "survival": [
@@ -1120,7 +1120,7 @@
    true
   ]
  },
- "strata@10%|s5_longchat": {
+ "ctxladder@10%|s5_longchat": {
   "tokens": 657,
   "ms": 12.949916999787092,
   "survival": [
@@ -1236,7 +1236,7 @@
    true
   ]
  },
- "strata|s6_config": {
+ "ctxladder|s6_config": {
   "tokens": 859,
   "ms": 6.210624997038394,
   "survival": [
@@ -1294,7 +1294,7 @@
    true
   ]
  },
- "strata@25%|s6_config": {
+ "ctxladder@25%|s6_config": {
   "tokens": 593,
   "ms": 6.091165996622294,
   "survival": [
@@ -1355,7 +1355,7 @@
    true
   ]
  },
- "strata@10%|s6_config": {
+ "ctxladder@10%|s6_config": {
   "tokens": 195,
   "ms": 6.0892500332556665,
   "survival": [

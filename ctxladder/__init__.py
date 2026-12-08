@@ -1,7 +1,7 @@
-"""Strata: LLM-agnostic, model-free, reversible context compaction.
+"""ctxladder: LLM-agnostic, model-free, reversible context compaction.
 
-    from strata import compact, Store
-    res = compact(messages, ratio=0.4, store=Store("strata.json"))
+    from ctxladder import compact, Store
+    res = compact(messages, ratio=0.4, store=Store("ctxladder.json"))
     client.chat.completions.create(model=..., messages=res.messages)
 """
 from .core import CompactResult, compact

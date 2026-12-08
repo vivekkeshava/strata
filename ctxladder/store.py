@@ -26,7 +26,7 @@ class Store:
     def recall(self, ref: str, grep: Optional[str] = None, max_chars: Optional[int] = None) -> str:
         text = self.data.get(ref.strip())
         if text is None:
-            return f"[strata: unknown ref {ref}]"
+            return f"[ctxladder: unknown ref {ref}]"
         if grep:
             rx = re.compile(grep, re.I)
             text = "\n".join(l for l in text.splitlines() if rx.search(l))
@@ -47,5 +47,5 @@ _PARAMS = {"type": "object",
            "properties": {"ref": {"type": "string"}, "grep": {"type": "string"}},
            "required": ["ref"]}
 RECALL_TOOL_OPENAI = {"type": "function",
-                      "function": {"name": "strata_recall", "description": _DESC, "parameters": _PARAMS}}
-RECALL_TOOL_ANTHROPIC = {"name": "strata_recall", "description": _DESC, "input_schema": _PARAMS}
+                      "function": {"name": "ctxladder_recall", "description": _DESC, "parameters": _PARAMS}}
+RECALL_TOOL_ANTHROPIC = {"name": "ctxladder_recall", "description": _DESC, "input_schema": _PARAMS}

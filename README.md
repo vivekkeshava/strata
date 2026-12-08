@@ -1,31 +1,31 @@
 <div align="center">
 
-# Strata
+# ctxladder
 
 **Adaptive context compaction for LLM apps and agents.**
 Model-free · provider-agnostic · reversible · ~15–25 ms per conversation · zero dependencies
 
 [Quick start](#quick-start) · [Why adaptive](#why-adaptive) · [How it works](#how-it-works) · [Benchmarks](#benchmarks) · [Limitations](#limitations--roadmap)
 
-<img src="docs/heldout.svg" alt="Held-out benchmark: tokens saved vs questions answered correctly for Strata, Headroom, RTK, full context and a sliding window" width="920">
+<img src="docs/heldout.svg" alt="Held-out benchmark: tokens saved vs questions answered correctly for ctxladder, Headroom, RTK, full context and a sliding window" width="920">
 
 </div>
 
 Agent transcripts are mostly redundancy: 700-line access logs where one line matters, JSON
 dumps of 240 near-identical records, the same file read three times, assistant filler repeated
-every turn. Strata rewrites a chat transcript just before it is sent to **any** model, so you pay
+every turn. ctxladder rewrites a chat transcript just before it is sent to **any** model, so you pay
 for the information, not the bulk. It needs no model, no GPU and no API key.
 
 ## Quick start
 
 ```bash
-pip install git+https://github.com/vivekkeshava/strata          # + [tiktoken] for exact counts
+pip install git+https://github.com/vivekkeshava/ctxladder       # + [tiktoken] for exact counts
 ```
 
 ```python
-from strata import compact, Store
+from ctxladder import compact, Store
 
-store = Store("strata_store.json")              # keeps originals, so compaction is reversible
+store = Store("ctxladder_store.json")           # keeps originals, so compaction is reversible
 res = compact(messages, store=store)            # adaptive: sizes itself to the content
 print(res.tokens_before, "->", res.tokens_after, res.levels)
 
@@ -36,21 +36,21 @@ Works on OpenAI-style messages (`role: tool`, `tool_calls`) and Anthropic conten
 (`tool_use` / `tool_result`). Tool calls, images and message structure are never altered, so the
 result is always a valid request for the same API.
 
-**Drop-in wrappers** compact every request and add a `strata_recall` tool when something was elided:
+**Drop-in wrappers** compact every request and add a `ctxladder_recall` tool when something was elided:
 
 ```python
-from strata.adapters import wrap_openai, wrap_anthropic
+from ctxladder.adapters import wrap_openai, wrap_anthropic
 client = wrap_openai(OpenAI())          # or wrap_anthropic(Anthropic())
-# in your tool loop:  client.strata_store.recall(ref, grep)
+# in your tool loop:  client.ctxladder_store.recall(ref, grep)
 ```
 
 **CLI:**
 
 ```bash
-strata compact convo.json -o out.json --store s.json         # adaptive
-strata compact convo.json --ratio 0.25                        # with a 25% ceiling
-kubectl get pods -o json | strata pipe --query "crashloop"    # any text, as a pipe filter
-strata recall 3fa9c2b1 --store s.json --grep ERROR            # bring elided content back
+ctxladder compact convo.json -o out.json --store s.json         # adaptive
+ctxladder compact convo.json --ratio 0.25                       # with a 25% ceiling
+kubectl get pods -o json | ctxladder pipe --query "crashloop"   # any text, as a pipe filter
+ctxladder recall 3fa9c2b1 --store s.json --grep ERROR           # bring elided content back
 ```
 
 See [`examples/agent_loop.py`](examples/agent_loop.py) for a complete tool loop with recall.
@@ -61,12 +61,12 @@ Most compactors take a fixed ratio ("keep 30%") or a fixed rule ("summarize when
 right size depends on the content. A 30k-token log with one interesting line should shrink by
 97%; a 2k-token config the user is editing shouldn't shrink at all.
 
-Strata prices tokens instead. It keeps adding detail while the information gained per extra
+ctxladder prices tokens instead. It keeps adding detail while the information gained per extra
 token is worth it (`lam`, default `0.004`), and never thins any message below a quality floor
 (`min_fidelity`, default `0.5`) unless a hard ceiling forces it. Each conversation gets the size
 its content deserves:
 
-| on the held-out set | full | Strata adaptive | saved |
+| on the held-out set | full | ctxladder adaptive | saved |
 |---|---:|---:|---:|
 | Java service log with 3 stack traces | 17,504 | 3,639 | 79% |
 | `git log --stat` + grep + find + file read | 10,253 | 6,776 | 34% |
@@ -116,9 +116,9 @@ The model-free signals behind the scores:
 | [Headroom](https://github.com/chopratejas/headroom) | content-aware transforms per message | message | optional | yes (CCR) |
 | [LLMLingua](https://github.com/microsoft/LLMLingua) | token pruning by small-LM perplexity | token | yes | no |
 | summarizing compaction (`/compact`, MemGPT, LangChain) | an LLM writes a summary | whole history | yes | no |
-| **Strata** | multi-resolution ladder + global value/token allocation | **conversation** | **no** | **yes** |
+| **ctxladder** | multi-resolution ladder + global value/token allocation | **conversation** | **no** | **yes** |
 
-These compose. RTK at the shell, Strata over the transcript, and a summarizer for truly long
+These compose. RTK at the shell, ctxladder over the transcript, and a summarizer for truly long
 horizons can all run together.
 
 ## Benchmarks
@@ -132,8 +132,8 @@ applied at the command level, the way it's used (`rtk git log`, `rtk pytest`, `r
 
 ### Held-out set (the headline)
 
-7 sessions and 126 answers per method, built **after** Strata's code was frozen (git tag
-[`heldout-freeze`](https://github.com/vivekkeshava/strata/tree/heldout-freeze)) and never used for tuning. It covers `git log --stat`,
+7 sessions and 126 answers per method, built **after** ctxladder's code was frozen (git tag
+[`heldout-freeze`](https://github.com/vivekkeshava/ctxladder/tree/heldout-freeze)) and never used for tuning (the project was named Strata then; the rename changed names only). It covers `git log --stat`,
 `git show` diffs, Java stack traces, nested Kubernetes JSON, CSV, a support chat with a corrected
 fact, and an iterative debug loop.
 
@@ -142,19 +142,19 @@ fact, and an iterative debug loop.
 | full context | 60,392 | — | 99.2% | 98.4% |
 | RTK | 27,859 | 53.9% | 74.6% | 73.8% |
 | Headroom | 32,481 | 46.2% | **80.2%** | 79.4% |
-| **Strata (adaptive)** | **17,973** | **70.2%** | 77.0% | **89.7%** † |
-| Strata ≤25% | 8,930 | 85.2% | 73.8% | 77.0% |
-| Strata ≤10% | 3,893 | 93.6% | 59.5% | 61.9% |
+| **ctxladder (adaptive)** | **17,973** | **70.2%** | 77.0% | **89.7%** † |
+| ctxladder ≤25% | 8,930 | 85.2% | 73.8% | 77.0% |
+| ctxladder ≤10% | 3,893 | 93.6% | 59.5% | 61.9% |
 | sliding window | 4,510 | 92.5% | 19.0% | 38.9% |
 
-† Strata spends 27,213 tokens (55.3% saved) when it knows the question: relevance raises the
+† ctxladder spends 27,213 tokens (55.3% saved) when it knows the question: relevance raises the
 value of related content.
 
 **Reading it straight:**
 
-- **Blind:** Headroom is 3 points more accurate while Strata sends 42% fewer tokens.
-- **Question known:** Strata wins on both axes, +10 points over Headroom with more tokens saved.
-- **With one recall round:** Strata goes to 80.2%, and Strata ≤10% to 69.8%.
+- **Blind:** Headroom is 3 points more accurate while ctxladder sends 42% fewer tokens.
+- **Question known:** ctxladder wins on both axes, +10 points over Headroom with more tokens saved.
+- **With one recall round:** ctxladder goes to 80.2%, and ctxladder ≤10% to 69.8%.
 
 <details>
 <summary><b>Dev set</b> (6 sessions; used during development, so optimistic)</summary>
@@ -164,16 +164,16 @@ value of related content.
 | full context | 89,268 | — | 99.1% | 100% | 99.1% |
 | RTK | 16,387 | 81.6% | 73.1% | 75.0% | — |
 | Headroom | 31,724 | 64.5% | 85.2% | 86.1% | — |
-| **Strata (adaptive)** | 18,949 | 78.8% | **92.6%** | **97.2%** | 93.5% |
-| Strata ≤25% | 10,519 | 88.2% | 69.4% | 83.3% | 88.9% |
-| Strata ≤10% | 6,564 | 92.6% | 70.4% | 74.1% | 85.2% |
+| **ctxladder (adaptive)** | 18,949 | 78.8% | **92.6%** | **97.2%** | 93.5% |
+| ctxladder ≤25% | 10,519 | 88.2% | 69.4% | 83.3% | 88.9% |
+| ctxladder ≤10% | 6,564 | 92.6% | 70.4% | 74.1% | 85.2% |
 | sliding window | 5,943 | 93.3% | 33.3% | 30.6% | — |
 
 The drop from 92.6% (dev) to 77.0% (held-out) on blind QA is the overfitting the held-out set was
 built to expose. Trust the held-out numbers.
 </details>
 
-**Speed** (all 7 held-out sessions, Apple M-series laptop): Strata ~95 ms total, Headroom ~2 s, RTK free
+**Speed** (all 7 held-out sessions, Apple M-series laptop): ctxladder ~95 ms total, Headroom ~2 s, RTK free
 at read time (it runs with the command).
 
 **Reproduce:**

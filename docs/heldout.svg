@@ -18,7 +18,7 @@
       .s1{fill:#338ced;stroke:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.ring{stroke:#8f8f8f}}
     </style>
 <rect class="bg" width="920" height="470" rx="8"/>
-<text class="t" x="20" y="30">Held-out: Strata saves the most tokens at comparable or better accuracy</text>
+<text class="t" x="20" y="30">Held-out: ctxladder saves the most tokens at comparable or better accuracy</text>
 <text class="sub" x="20" y="48">7 unseen sessions · 126 questions × 3 trials · reader: Claude Haiku · up and to the right is better</text>
 <text class="pt" x="70" y="86">Compaction blind to the next question</text>
 <line class="grid" x1="70" x2="430" y1="398.0" y2="398.0"/>
@@ -44,12 +44,12 @@
 <text class="lbl" x="255.9" y="201.7" text-anchor="end">RTK <tspan class="val">75%</tspan></text>
 <g><title>Headroom: 46.2% tokens saved, 80.2% answers correct</title><path class="s3 m" d="M236.4,158.0 l7.5,7.5 l-7.5,7.5 l-7.5,-7.5z"/></g>
 <text class="lbl" x="226.4" y="155.5" text-anchor="end">Headroom <tspan class="val">80%</tspan></text>
-<g><title>Strata (adaptive): 70.2% tokens saved, 77.0% answers correct</title><circle class="s1 m" cx="322.9" cy="174.7" r="6"/></g>
-<text class="lbl" x="332.9" y="165.7" text-anchor="start">Strata (adaptive) <tspan class="val">77%</tspan></text>
-<g><title>Strata ≤25%: 85.2% tokens saved, 73.8% answers correct</title><circle class="s1 m" cx="376.8" cy="184.0" r="6"/></g>
-<text class="lbl" x="370.8" y="206.0" text-anchor="end">Strata ≤25% <tspan class="val">74%</tspan></text>
-<g><title>Strata ≤10%: 93.6% tokens saved, 59.5% answers correct</title><circle class="s1 m" cx="406.8" cy="225.4" r="6"/></g>
-<text class="lbl" x="396.8" y="242.4" text-anchor="end">Strata ≤10% <tspan class="val">60%</tspan></text>
+<g><title>ctxladder (adaptive): 70.2% tokens saved, 77.0% answers correct</title><circle class="s1 m" cx="322.9" cy="174.7" r="6"/></g>
+<text class="lbl" x="332.9" y="165.7" text-anchor="start">ctxladder (adaptive) <tspan class="val">77%</tspan></text>
+<g><title>ctxladder ≤25%: 85.2% tokens saved, 73.8% answers correct</title><circle class="s1 m" cx="376.8" cy="184.0" r="6"/></g>
+<text class="lbl" x="370.8" y="206.0" text-anchor="end">ctxladder ≤25% <tspan class="val">74%</tspan></text>
+<g><title>ctxladder ≤10%: 93.6% tokens saved, 59.5% answers correct</title><circle class="s1 m" cx="406.8" cy="225.4" r="6"/></g>
+<text class="lbl" x="396.8" y="242.4" text-anchor="end">ctxladder ≤10% <tspan class="val">60%</tspan></text>
 <g><title>Sliding window: 92.5% tokens saved, 19.0% answers correct</title><circle class="ring" cx="403.1" cy="342.8" r="5.5"/></g>
 <text class="lbl" x="393.1" y="346.8" text-anchor="end">Sliding window <tspan class="val">19%</tspan></text>
 <text class="pt" x="530" y="86">Next question known (agent loop)</text>
@@ -76,12 +76,12 @@
 <text class="lbl" x="714.6" y="204.0" text-anchor="end">RTK <tspan class="val">74%</tspan></text>
 <g><title>Headroom: 45.9% tokens saved, 79.4% answers correct</title><path class="s3 m" d="M695.2,160.3 l7.5,7.5 l-7.5,7.5 l-7.5,-7.5z"/></g>
 <text class="lbl" x="685.2" y="157.8" text-anchor="end">Headroom <tspan class="val">79%</tspan></text>
-<g><title>Strata (adaptive): 55.3% tokens saved, 89.7% answers correct</title><circle class="s1 m" cx="728.9" cy="137.9" r="6"/></g>
-<text class="lbl" x="738.9" y="128.9" text-anchor="start">Strata (adaptive) <tspan class="val">90%</tspan></text>
-<g><title>Strata ≤25%: 84.6% tokens saved, 77.0% answers correct</title><circle class="s1 m" cx="834.7" cy="174.7" r="6"/></g>
-<text class="lbl" x="828.7" y="196.7" text-anchor="end">Strata ≤25% <tspan class="val">77%</tspan></text>
-<g><title>Strata ≤10%: 93.1% tokens saved, 61.9% answers correct</title><circle class="s1 m" cx="865.2" cy="218.5" r="6"/></g>
-<text class="lbl" x="855.2" y="235.5" text-anchor="end">Strata ≤10% <tspan class="val">62%</tspan></text>
+<g><title>ctxladder (adaptive): 55.3% tokens saved, 89.7% answers correct</title><circle class="s1 m" cx="728.9" cy="137.9" r="6"/></g>
+<text class="lbl" x="738.9" y="128.9" text-anchor="start">ctxladder (adaptive) <tspan class="val">90%</tspan></text>
+<g><title>ctxladder ≤25%: 84.6% tokens saved, 77.0% answers correct</title><circle class="s1 m" cx="834.7" cy="174.7" r="6"/></g>
+<text class="lbl" x="828.7" y="196.7" text-anchor="end">ctxladder ≤25% <tspan class="val">77%</tspan></text>
+<g><title>ctxladder ≤10%: 93.1% tokens saved, 61.9% answers correct</title><circle class="s1 m" cx="865.2" cy="218.5" r="6"/></g>
+<text class="lbl" x="855.2" y="235.5" text-anchor="end">ctxladder ≤10% <tspan class="val">62%</tspan></text>
 <g><title>Sliding window: 65.0% tokens saved, 38.9% answers correct</title><circle class="ring" cx="764.1" cy="285.2" r="5.5"/></g>
 <text class="lbl" x="754.1" y="289.2" text-anchor="end">Sliding window <tspan class="val">39%</tspan></text>
 <text class="ax" x="250.0" y="456" text-anchor="middle">tokens saved vs full context →</text>

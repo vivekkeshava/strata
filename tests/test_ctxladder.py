@@ -5,10 +5,10 @@ import sys
 
 import pytest
 
-from strata import Store, compact, compact_text, heuristic_count
-from strata.analyze import anchors, detect_kind
-from strata.structural import compact_json, fold
-from strata.adapters import wrap_openai
+from ctxladder import Store, compact, compact_text, heuristic_count
+from ctxladder.analyze import anchors, detect_kind
+from ctxladder.structural import compact_json, fold
+from ctxladder.adapters import wrap_openai
 
 
 def access_log(n=400, seed=0):
@@ -178,7 +178,7 @@ def test_compact_text_pipe():
 def test_cli(tmp_path):
     p = tmp_path / "c.json"
     p.write_text(json.dumps(convo()))
-    r = subprocess.run([sys.executable, "-m", "strata", "compact", str(p), "--ratio", "0.2",
+    r = subprocess.run([sys.executable, "-m", "ctxladder", "compact", str(p), "--ratio", "0.2",
                         "--store", str(tmp_path / "s.json")], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     assert len(json.loads(r.stdout)) == len(convo())
@@ -201,7 +201,7 @@ def test_openai_adapter_adds_recall_tool():
 
     c = wrap_openai(Client(), ratio=0.1)
     assert c.chat.completions.create(model="m", messages=convo()) == "ok"
-    assert any(t["function"]["name"] == "strata_recall" for t in seen["tools"])
+    assert any(t["function"]["name"] == "ctxladder_recall" for t in seen["tools"])
     assert len(json.dumps(seen["messages"])) < len(json.dumps(convo())) * 0.3
 
 
@@ -213,7 +213,7 @@ def test_interleaved_log_groups_and_keeps_rare_lines():
              for i in range(500)]
     lines[200] = "2026-01-01T00:00:20Z INFO GET /checkout 502 31ms"
     lines[300] = lines[300].rsplit(" ", 1)[0] + " 9999ms"
-    from strata.structural import structural
+    from ctxladder.structural import structural
     out = structural("\n".join(lines), "log")
     assert "/checkout 502" in out and "9999ms" in out
     assert len(out) < len("\n".join(lines)) * 0.1

@@ -57,7 +57,7 @@ def compact(messages: List[dict], *, budget: Optional[int] = None, ratio: Option
             store: Optional[Store] = None) -> CompactResult:
     """Compact a chat transcript.
 
-    Adaptive by default: Strata keeps buying detail (upgrading renditions)
+    Adaptive by default: ctxladder keeps buying detail (upgrading renditions)
     while the value gained per extra token is above ``lam``, so each
     conversation gets the size its content deserves. Lower ``lam`` = keep more.
     No unit drops below ``min_fidelity`` (share of its novel salient content

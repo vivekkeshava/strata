@@ -1,4 +1,4 @@
-"""Benchmark: full context vs RTK vs Headroom vs Strata (vs a sliding-window baseline).
+"""Benchmark: full context vs RTK vs Headroom vs ctxladder (vs a sliding-window baseline).
 
 Metrics per method, over all scenarios:
   tokens     - tiktoken o200k over an identical transcript rendering
@@ -24,7 +24,7 @@ import tiktoken
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
-from strata import compact  # noqa: E402
+from ctxladder import compact  # noqa: E402
 
 HEADROOM_PY = os.environ.get("HEADROOM_PY",
                              os.path.expanduser("~/.local/pipx/venvs/headroom-ai/bin/python"))
@@ -100,31 +100,31 @@ def m_headroom_aggr(msgs):
                      target_ratio=0.25)
 
 
-def _strata(msgs, variant="raw", **kw):
+def _ladder(msgs, variant="raw", **kw):
     t0 = time.perf_counter()
     res = compact(to_openai(msgs, variant), count=ntok, **kw)
     return res.messages, (time.perf_counter() - t0) * 1000
 
 
-def m_strata(msgs):
-    return _strata(msgs)
+def m_ladder(msgs):
+    return _ladder(msgs)
 
 
-def m_strata25(msgs):
-    return _strata(msgs, ratio=0.25)
+def m_ladder25(msgs):
+    return _ladder(msgs, ratio=0.25)
 
 
-def m_strata10(msgs):
-    return _strata(msgs, ratio=0.10)
+def m_ladder10(msgs):
+    return _ladder(msgs, ratio=0.10)
 
 
-def m_rtk_strata(msgs):
-    return _strata(msgs, "rtk")
+def m_rtk_ladder(msgs):
+    return _ladder(msgs, "rtk")
 
 
 METHODS = {"full": m_full, "rtk": m_rtk, "headroom": m_headroom, "headroom_aggr": m_headroom_aggr,
-           "strata": m_strata, "strata@25%": m_strata25, "strata@10%": m_strata10,
-           "rtk+strata": m_rtk_strata}
+           "ctxladder": m_ladder, "ctxladder@25%": m_ladder25, "ctxladder@10%": m_ladder10,
+           "rtk+ctxladder": m_rtk_ladder}
 
 
 def truncate_to(msgs_full, budget):
@@ -207,7 +207,7 @@ def main():
                     help="shell command: prompt on stdin -> answer on stdout; {model} is substituted")
     ap.add_argument("--query-aware", action="store_true",
                     help="put the questions in the final user turn BEFORE compaction")
-    ap.add_argument("--recall", action="store_true", help="let the reader RECALL refs (strata store)")
+    ap.add_argument("--recall", action="store_true", help="let the reader RECALL refs (ctxladder store)")
     a = ap.parse_args()
     global READER
     READER = a.reader_cmd
@@ -222,7 +222,7 @@ def main():
             qs = "\n".join(f"{i + 1}. {qa['q']}" for i, qa in enumerate(sc["qa"]))
             sc["messages"] = sc["messages"][:-1] + [{"role": "user", "content": "Answer these:\n" + qs}]
     tag = a.corpus + "_" + a.model + ("_qaware" if a.query_aware else "") + ("_recall" if a.recall else "")
-    from strata.core import _ref
+    from ctxladder.core import _ref
     stores = {}
     for sname, sc in corpus.items():
         stores[sname] = {}
@@ -232,17 +232,17 @@ def main():
                     stores[sname][_ref(v)] = v
     rows = {}       # (method, scenario) -> dict
     for sname, sc in corpus.items():
-        strata_tokens = None
+        ctxladder_tokens = None
         for meth in methods:
             if meth == "window":
                 continue
             msgs, ms = METHODS[meth](sc["messages"])
             t = render(msgs)
             rows[(meth, sname)] = {"text": t, "tokens": ntok(t), "ms": ms}
-            if meth == "strata":
-                strata_tokens = ntok(t)
+            if meth == "ctxladder":
+                ctxladder_tokens = ntok(t)
         if "window" in methods:
-            budget = strata_tokens or ntok(render(to_openai(sc["messages"], "raw"))) // 4
+            budget = ctxladder_tokens or ntok(render(to_openai(sc["messages"], "raw"))) // 4
             t = render(truncate_to(to_openai(sc["messages"], "raw"), budget))
             rows[("window", sname)] = {"text": t, "tokens": ntok(t), "ms": 0.0}
         for meth in methods:
@@ -252,7 +252,7 @@ def main():
     if not a.no_llm:
         def solve(job):
             (meth, sname), prompt, trial = job
-            use_recall = a.recall and "strata" in meth
+            use_recall = a.recall and "ctxladder" in meth
             p = prompt + (RECALL_NOTE if use_recall else "")
             ans = ask(p, a.model, trial)
             if "_recall" in ans and use_recall:

@@ -3,13 +3,13 @@ Corpus: heldout · Reader: haiku · trials: 3 · query-aware: False · recall: T
 | method | tokens | saved vs full | fact survival | QA accuracy | compress ms |
 |---|---:|---:|---:|---:|---:|
 | full | 60,392 | 0.0% | 100.0% | 99.2% (125/126) | 0 |
-| strata | 17,973 | 70.2% | 92.9% | 80.2% (101/126) | 94 |
-| strata@25% | 8,930 | 85.2% | 83.3% | 77.0% (97/126) | 92 |
-| strata@10% | 3,893 | 93.6% | 69.0% | 69.8% (88/126) | 92 |
+| ctxladder | 17,973 | 70.2% | 92.9% | 80.2% (101/126) | 94 |
+| ctxladder@25% | 8,930 | 85.2% | 83.3% | 77.0% (97/126) | 92 |
+| ctxladder@10% | 3,893 | 93.6% | 69.0% | 69.8% (88/126) | 92 |
 
 Per-scenario tokens / QA correct:
 
-| scenario | full | strata | strata@25% | strata@10% |
+| scenario | full | ctxladder | ctxladder@25% | ctxladder@10% |
 |---|---:|---:|---:|---:|
 | h1_flask | 10,253 · 6.0/6 | 6,776 · 5.0/6 | 1,887 · 4.0/6 | 933 · 4.0/6 |
 | h2_javalog | 17,504 · 6.0/6 | 3,639 · 6.0/6 | 3,639 · 6.0/6 | 892 · 4.0/6 |

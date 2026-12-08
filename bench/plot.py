@@ -1,6 +1,6 @@
 """Render docs/heldout.svg: tokens saved vs QA accuracy on the held-out set.
 
-Two panels (query-blind, query-aware) sharing one y-scale. Strata's budget
+Two panels (query-blind, query-aware) sharing one y-scale. ctxladder's budget
 settings are joined into a trade-off curve. Light/dark via prefers-color-scheme.
 """
 import json
@@ -10,11 +10,11 @@ HERE = Path(__file__).parent
 OUT = HERE.parent / "docs" / "heldout.svg"
 
 SERIES = {  # name -> (css class, shape)
-    "strata": ("s1", "circle"), "strata@25%": ("s1", "circle"), "strata@10%": ("s1", "circle"),
+    "ctxladder": ("s1", "circle"), "ctxladder@25%": ("s1", "circle"), "ctxladder@10%": ("s1", "circle"),
     "rtk": ("s2", "square"), "headroom": ("s3", "diamond"),
     "full": ("ref", "ring"), "window": ("ref", "ring"),
 }
-LABEL = {"strata": "Strata (adaptive)", "strata@25%": "Strata ≤25%", "strata@10%": "Strata ≤10%",
+LABEL = {"ctxladder": "ctxladder (adaptive)", "ctxladder@25%": "ctxladder ≤25%", "ctxladder@10%": "ctxladder ≤10%",
          "rtk": "RTK", "headroom": "Headroom", "full": "Full context", "window": "Sliding window"}
 
 
@@ -47,7 +47,7 @@ def mark(shape, x, y, cls):
 
 
 # label offsets (dx, dy, anchor) tuned per point to avoid collisions
-OFF = {"strata": (10, -9, "start"), "strata@25%": (-6, 22, "end"), "strata@10%": (-10, 17, "end"),
+OFF = {"ctxladder": (10, -9, "start"), "ctxladder@25%": (-6, 22, "end"), "ctxladder@10%": (-10, 17, "end"),
        "rtk": (-8, 20, "end"), "headroom": (-10, -10, "end"), "full": (10, 4, "start"),
        "window": (-10, 4, "end")}
 
@@ -61,7 +61,7 @@ def panel(ox, title, pts):
         g.append(f'<text class="tick" x="{ox - 8}" y="{sy(v) + 4:.1f}" text-anchor="end">{v}%</text>')
         g.append(f'<text class="tick" x="{sx(v):.1f}" y="{T0 + PH + 18}" text-anchor="middle">{v}%</text>')
     g.append(f'<line class="axis" x1="{ox}" x2="{ox + PW}" y1="{T0 + PH}" y2="{T0 + PH}"/>')
-    curve = [pts[m] for m in ("strata", "strata@25%", "strata@10%") if m in pts]
+    curve = [pts[m] for m in ("ctxladder", "ctxladder@25%", "ctxladder@10%") if m in pts]
     if len(curve) > 1:
         d = " ".join(f"{'M' if i == 0 else 'L'}{sx(x):.1f},{sy(y):.1f}" for i, (x, y) in enumerate(curve))
         g.append(f'<path class="s1 line" d="{d}"/>')
@@ -102,7 +102,7 @@ def main():
 <desc id="desc">Seven unseen agent sessions, 126 questions, Claude Haiku reader. Up and right is better.</desc>
 <style>{css}</style>
 <rect class="bg" width="{W}" height="{H}" rx="8"/>
-<text class="t" x="{L0 - 50}" y="30">Held-out: Strata saves the most tokens at comparable or better accuracy</text>
+<text class="t" x="{L0 - 50}" y="30">Held-out: ctxladder saves the most tokens at comparable or better accuracy</text>
 <text class="sub" x="{L0 - 50}" y="48">7 unseen sessions · 126 questions × 3 trials · reader: Claude Haiku · up and to the right is better</text>
 {p1}
 {p2}

@@ -57,7 +57,7 @@
    true
   ]
  },
- "strata|h1_flask": {
+ "ctxladder|h1_flask": {
   "tokens": 6776,
   "ms": 29.358332976698875,
   "survival": [
@@ -115,7 +115,7 @@
    true
   ]
  },
- "strata@25%|h1_flask": {
+ "ctxladder@25%|h1_flask": {
   "tokens": 1887,
   "ms": 28.793000034056604,
   "survival": [
@@ -175,7 +175,7 @@
    true
   ]
  },
- "strata@10%|h1_flask": {
+ "ctxladder@10%|h1_flask": {
   "tokens": 933,
   "ms": 28.774875041563064,
   "survival": [
@@ -294,7 +294,7 @@
    true
   ]
  },
- "strata|h2_javalog": {
+ "ctxladder|h2_javalog": {
   "tokens": 3639,
   "ms": 19.093249982688576,
   "survival": [
@@ -352,7 +352,7 @@
    true
   ]
  },
- "strata@25%|h2_javalog": {
+ "ctxladder@25%|h2_javalog": {
   "tokens": 3639,
   "ms": 18.972915946505964,
   "survival": [
@@ -410,7 +410,7 @@
    true
   ]
  },
- "strata@10%|h2_javalog": {
+ "ctxladder@10%|h2_javalog": {
   "tokens": 892,
   "ms": 18.906917015556246,
   "survival": [
@@ -527,7 +527,7 @@
    true
   ]
  },
- "strata|h3_k8s": {
+ "ctxladder|h3_k8s": {
   "tokens": 1161,
   "ms": 11.20466599240899,
   "survival": [
@@ -588,7 +588,7 @@
    true
   ]
  },
- "strata@25%|h3_k8s": {
+ "ctxladder@25%|h3_k8s": {
   "tokens": 1161,
   "ms": 11.137666995637119,
   "survival": [
@@ -649,7 +649,7 @@
    true
   ]
  },
- "strata@10%|h3_k8s": {
+ "ctxladder@10%|h3_k8s": {
   "tokens": 108,
   "ms": 11.150792008265853,
   "survival": [
@@ -768,7 +768,7 @@
    true
   ]
  },
- "strata|h4_csv": {
+ "ctxladder|h4_csv": {
   "tokens": 456,
   "ms": 8.817875001113862,
   "survival": [
@@ -826,7 +826,7 @@
    true
   ]
  },
- "strata@25%|h4_csv": {
+ "ctxladder@25%|h4_csv": {
   "tokens": 456,
   "ms": 8.716707990970463,
   "survival": [
@@ -884,7 +884,7 @@
    true
   ]
  },
- "strata@10%|h4_csv": {
+ "ctxladder@10%|h4_csv": {
   "tokens": 456,
   "ms": 8.690791029948741,
   "survival": [
@@ -1000,7 +1000,7 @@
    true
   ]
  },
- "strata|h5_review": {
+ "ctxladder|h5_review": {
   "tokens": 4670,
   "ms": 13.709958991967142,
   "survival": [
@@ -1060,7 +1060,7 @@
    true
   ]
  },
- "strata@25%|h5_review": {
+ "ctxladder@25%|h5_review": {
   "tokens": 516,
   "ms": 13.582666986621916,
   "survival": [
@@ -1119,7 +1119,7 @@
    true
   ]
  },
- "strata@10%|h5_review": {
+ "ctxladder@10%|h5_review": {
   "tokens": 516,
   "ms": 13.543999986723065,
   "survival": [
@@ -1236,7 +1236,7 @@
    true
   ]
  },
- "strata|h6_support": {
+ "ctxladder|h6_support": {
   "tokens": 489,
   "ms": 2.094874973408878,
   "survival": [
@@ -1294,7 +1294,7 @@
    true
   ]
  },
- "strata@25%|h6_support": {
+ "ctxladder@25%|h6_support": {
   "tokens": 489,
   "ms": 1.9829999655485153,
   "survival": [
@@ -1352,7 +1352,7 @@
    true
   ]
  },
- "strata@10%|h6_support": {
+ "ctxladder@10%|h6_support": {
   "tokens": 489,
   "ms": 1.9638339872471988,
   "survival": [
@@ -1468,7 +1468,7 @@
    true
   ]
  },
- "strata|h7_iterdebug": {
+ "ctxladder|h7_iterdebug": {
   "tokens": 782,
   "ms": 9.469374956097454,
   "survival": [
@@ -1527,7 +1527,7 @@
    true
   ]
  },
- "strata@25%|h7_iterdebug": {
+ "ctxladder@25%|h7_iterdebug": {
   "tokens": 782,
   "ms": 9.289000008720905,
   "survival": [
@@ -1587,7 +1587,7 @@
    true
   ]
  },
- "strata@10%|h7_iterdebug": {
+ "ctxladder@10%|h7_iterdebug": {
   "tokens": 499,
   "ms": 9.24341700738296,
   "survival": [

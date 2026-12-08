@@ -1,6 +1,6 @@
 """HELD-OUT benchmark corpus.
 
-Written after Strata's heuristics were frozen and never used to tune them.
+Written after ctxladder's heuristics were frozen and never used to tune them.
 It deliberately uses different repos, formats and failure modes from the dev
 corpus (build_corpus.py): `git log --stat`, `git show` diffs, Java stack traces,
 nested Kubernetes JSON, CSV, a support chat with a *corrected* fact, and an

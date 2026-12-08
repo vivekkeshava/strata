@@ -1,5 +1,5 @@
 [project]
-name = "strata-compact"
+name = "ctxladder"
 version = "0.1.0"
 description = "Adaptive, model-free, reversible context compaction for LLM apps and agents"
 license = { text = "MIT" }
@@ -12,11 +12,11 @@ tiktoken = ["tiktoken"]
 dev = ["pytest", "tiktoken"]
 
 [project.scripts]
-strata = "strata.__main__:main"
+ctxladder = "ctxladder.__main__:main"
 
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["strata"]
+packages = ["ctxladder"]

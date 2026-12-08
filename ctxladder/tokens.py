@@ -1,6 +1,6 @@
 """Pluggable token counting.
 
-Strata never needs a model. Token counts only steer the budget allocator, so a
+ctxladder never needs a model. Token counts only steer the budget allocator, so a
 cheap estimate is fine; tiktoken is used when it is installed, and any callable
 ``str -> int`` can be passed in (e.g. a provider's own tokenizer).
 """
